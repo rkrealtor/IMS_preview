@@ -1,0 +1,20 @@
+{
+  "name": "property-inventory-manager",
+  "version": "2.0.0",
+  "description": "Offline property inventory and agreement register viewer",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs ../",
+    "test": "node test/t_crypto.js && node test/t_query.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fflate": "0.8.4"
+  },
+  "private": true,
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

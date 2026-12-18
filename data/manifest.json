@@ -1,0 +1,12 @@
+{
+  "title": "Inventory Management Software",
+  "files": [
+    "CorporateClients.xlsx",
+    "NonCorporateClients.xlsx"
+  ],
+  "autoLockMinutes": 10,
+  "documents": {
+    "folder": "docs/",
+    "encrypted": true
+  }
+}

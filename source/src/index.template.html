@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '{{SCRIPT_HASH}}'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src blob:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Properties">
+<title>Property Inventory</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="currentColor"/><path d="M8 25V12l8-5 8 5v13" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M12.5 25v-6h7v6M12 14.5h2M18 14.5h2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <div><b id="brandTitle">Property Inventory</b><span id="brandMeta">Loading…</span></div>
+    </div>
+    <div class="top-actions">
+      <label class="asof" id="asOfWrap" hidden title="All dates, days left and availability are worked out for this day">As of <input type="date" id="asOf"></label>
+      <button class="btn" id="btnRefresh" data-act="refresh" hidden title="Re-read the Excel files"></button>
+      <button class="btn" id="btnLock" data-act="lock" hidden title="Forget the decrypted data until the password is entered again"></button>
+      <button class="btn" id="btnOpen" data-act="open" title="Open Excel files"></button>
+      <button class="btn" id="btnSettings" data-act="settings" title="Settings and tools"></button>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Sections" hidden></nav>
+  <main><div id="banner"></div><div id="view" class="view"><div class="center"><noscript><div class="err-box"><b>JavaScript is turned off.</b>This app needs JavaScript. Nothing is sent over the internet.</div></noscript><div class="progress-line" style="width:200px"><i></i></div></div></div></main>
+</div>
+<div id="layer"></div>
+<div id="busy" class="toast" hidden>Reading files…</div>
+<div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+<div id="tip" class="tip" hidden></div>
+<input type="file" id="fileInput" accept=".xlsx,.xlsm,.csv" multiple hidden>
+<script>{{SCRIPT}}</script>
+</body>
+</html>
